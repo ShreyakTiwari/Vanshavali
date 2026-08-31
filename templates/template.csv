@@ -1,0 +1,5 @@
+person_id,name,sex,father_person_id
+P1,Arjun,M,
+P2,Bitra,M,P1
+P3,Chand,M,P2
+P4,Devi,F,P2

@@ -1,0 +1,9 @@
+person_id,name,sex,father_person_id
+RAMA,Rama,M,DASHARATHA
+DASHARATHA,Dasharatha,M,AJA
+AJA,Aja,M,RAGHU
+RAGHU,Raghu,M,KUSHANABHA
+KUSHANABHA,Kushanabha,M,IKSHVAKU
+IKSHVAKU,Ikshvaku,M,VIVASVAN
+VIVASVAN,Vivasvan,M,MANU
+MANU,Manu,M,
